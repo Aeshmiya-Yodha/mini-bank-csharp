@@ -1,0 +1,61 @@
+# ----------------------------------------------------------------------------
+# .gitignore for .NET / C# projects
+# ----------------------------------------------------------------------------
+
+# Build output
+bin/
+obj/
+out/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MSBuild / build logs
+*.binlog
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Test results / coverage
+TestResults/
+[Cc]overage*/
+*.coverage
+*.coveragexml
+
+# Rider / ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Publish output
+publish/
+PublishProfiles/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Misc temp files
+*.log
+*.tmp
+*.swp
+*~
